@@ -1,0 +1,160 @@
+html,
+body {
+  margin: 0;
+  height: 100%;
+  background: #0f0f0f;
+  color: #f1f1f1;
+  font-family: "Roboto", Arial, sans-serif;
+}
+
+.masthead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 56px;
+  padding: 0 16px;
+  background: #0f0f0f;
+}
+
+.brand {
+  width: 120px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.search {
+  width: 520px;
+  height: 40px;
+  border: 1px solid #303030;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  padding: 0 16px;
+  color: #888;
+  font-size: 15px;
+  background: #121212;
+}
+
+.mast-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.mast-btn {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+}
+
+.mast-btn.is-bell {
+  position: relative;
+}
+
+#bell-count {
+  position: absolute;
+  right: 1px;
+  bottom: 1px;
+  min-width: 16px;
+  height: 16px;
+  padding: 0 4px;
+  border-radius: 8px;
+  background: #f00;
+  color: #fff;
+  font: 600 10.5px/16px "Roboto", Arial, sans-serif;
+  text-align: center;
+}
+
+.avatar-me {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #7b61ff, #ff8a00);
+}
+
+.page {
+  display: flex;
+  gap: 24px;
+  padding: 8px 24px;
+}
+
+.rail {
+  width: 220px;
+  padding-top: 4px;
+}
+
+.rail-item {
+  height: 38px;
+  border-radius: 8px;
+  margin-bottom: 4px;
+  background: #151515;
+}
+
+.rail-item.is-on {
+  background: #202020;
+}
+
+.rail-sep {
+  height: 1px;
+  background: #222;
+  margin: 10px 0;
+}
+
+.content {
+  flex: 1;
+}
+
+.hero {
+  height: 190px;
+  border-radius: 12px;
+  background: linear-gradient(120deg, #181818, #202020);
+  margin-bottom: 18px;
+}
+
+.chips-mock {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.chips-mock span {
+  height: 30px;
+  width: 80px;
+  border-radius: 8px;
+  background: #1f1f1f;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px 14px;
+}
+
+.card .thumb {
+  aspect-ratio: 16 / 9;
+  border-radius: 10px;
+  background: linear-gradient(120deg, #1a1a1a, #242424);
+}
+
+.card .l1 {
+  height: 14px;
+  width: 90%;
+  margin-top: 10px;
+  border-radius: 4px;
+  background: #1d1d1d;
+}
+
+.card .l2 {
+  height: 11px;
+  width: 55%;
+  margin-top: 7px;
+  border-radius: 4px;
+  background: #191919;
+}
